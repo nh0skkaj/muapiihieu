@@ -6,113 +6,13 @@ VERSION:2.0
 X-WR-CALNAME:Man Utd Men
 BEGIN:VEVENT
 CLASS:PUBLIC
-DESCRIPTION:Chelsea vs Man Utd - Premier League.\n\nAll dates subject to c
- hange. For fixture info visit https://www.manutd.com/en/matches/mens-team
- /fixtures. For match coverage\, highlights and reaction go to https://www
- .manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets an
- d hospitality info.
-DTEND:20261031T143000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20261031T123000Z
-LOCATION:Stamford Bridge\, London
-SEQUENCE:0
-SUMMARY:Chelsea vs Man Utd - Premier League
-UID:4othg6zhiyox0rivijbld3swk
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-CLASS:PUBLIC
-DESCRIPTION:Man Utd vs Roma - UEFA Champions League.\n\nAll dates subject 
- to change. For fixture info visit https://www.manutd.com/en/matches/mens-
- team/fixtures. For match coverage\, highlights and reaction go to https:/
- /www.manutd.com/en/mutv\, and visit https://tickets.manutd.com for ticket
- s and hospitality info.
-DTEND:20261103T220000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20261103T200000Z
-LOCATION:Old Trafford\, Manchester
-SEQUENCE:0
-SUMMARY:Man Utd vs Roma - UEFA Champions League
-UID:5rqrsahzx7cf2ieal6ezzw9as
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-CLASS:PUBLIC
-DESCRIPTION:Man Utd vs Villa - Premier League.\n\nAll dates subject to cha
- nge. For fixture info visit https://www.manutd.com/en/matches/mens-team/f
- ixtures. For match coverage\, highlights and reaction go to https://www.m
- anutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and 
- hospitality info.
-DTEND:20261108T183000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20261108T163000Z
-LOCATION:Old Trafford\, Manchester
-SEQUENCE:0
-SUMMARY:Man Utd vs Villa - Premier League
-UID:4tp842gtjqyx0bbp23n3em9zo
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-CLASS:PUBLIC
-DESCRIPTION:Liverpool vs Man Utd - Premier League.\n\nAll dates subject to
-  change. For fixture info visit https://www.manutd.com/en/matches/mens-te
- am/fixtures. For match coverage\, highlights and reaction go to https://w
- ww.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets 
- and hospitality info.
-DTEND:20261122T183000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20261122T163000Z
-LOCATION:Anfield\, Liverpool
-SEQUENCE:0
-SUMMARY:Liverpool vs Man Utd - Premier League
-UID:4wrsp64aq5fpx9pq0b76gdlhw
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-CLASS:PUBLIC
-DESCRIPTION:Sporting vs Man Utd - UEFA Champions League.\n\nAll dates subj
- ect to change. For fixture info visit https://www.manutd.com/en/matches/m
- ens-team/fixtures. For match coverage\, highlights and reaction go to htt
- ps://www.manutd.com/en/mutv\, and visit https://tickets.manutd.com for ti
- ckets and hospitality info.
-DTEND:20261125T220000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20261125T200000Z
-LOCATION:Estádio José Alvalade\, Lisboa
-SEQUENCE:0
-SUMMARY:Sporting vs Man Utd - UEFA Champions League
-UID:60hbuz490ko3ybbb9wll0z4lw
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-CLASS:PUBLIC
 DESCRIPTION:Man Utd vs Brentford - Premier League.\n\nAll dates subject to
   change. For fixture info visit https://www.manutd.com/en/matches/mens-te
  am/fixtures. For match coverage\, highlights and reaction go to https://w
  ww.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets 
  and hospitality info.
 DTEND:20261128T170000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20261128T150000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -132,7 +32,7 @@ DESCRIPTION:Newcastle vs Man Utd - Premier League.\n\nAll dates subject to
  ww.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets 
  and hospitality info.
 DTEND:20261202T221500Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20261202T201500Z
 LOCATION:St. James' Park\, Newcastle upon Tyne
 SEQUENCE:0
@@ -151,9 +51,9 @@ DESCRIPTION:Man Utd vs Coventry - Premier League.\n\nAll dates subject to
  m/fixtures. For match coverage\, highlights and reaction go to https://ww
  w.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets a
  nd hospitality info.
-DTEND:20261205T170000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20261205T150000Z
+DTEND:20261205T183500Z
+DTSTAMP:20261228T104855Z
+DTSTART:20261205T163500Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
 SUMMARY:Man Utd vs Coventry - Premier League
@@ -172,7 +72,7 @@ DESCRIPTION:Man Utd vs Leipzig - UEFA Champions League.\n\nAll dates subje
  s://www.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tic
  kets and hospitality info.
 DTEND:20261208T220000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20261208T200000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -192,7 +92,7 @@ DESCRIPTION:Palace vs Man Utd - Premier League.\n\nAll dates subject to ch
  manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and
   hospitality info.
 DTEND:20261213T210000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20261213T190000Z
 LOCATION:Selhurst Park\, London
 SEQUENCE:0
@@ -212,7 +112,7 @@ DESCRIPTION:Arsenal vs Man Utd - Premier League.\n\nAll dates subject to c
  .manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets an
  d hospitality info.
 DTEND:20261220T183000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20261220T163000Z
 LOCATION:Emirates Stadium\, London
 SEQUENCE:0
@@ -232,7 +132,7 @@ DESCRIPTION:Man Utd vs Forest - Premier League.\n\nAll dates subject to ch
  manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and
   hospitality info.
 DTEND:20261227T183000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20261227T163000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -252,7 +152,7 @@ DESCRIPTION:Man Utd vs Sunderland - Premier League.\n\nAll dates subject t
  www.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets
   and hospitality info.
 DTEND:20261230T213000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20261230T193000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -272,7 +172,7 @@ DESCRIPTION:Brighton vs Man Utd - Premier League.\n\nAll dates subject to
  w.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets a
  nd hospitality info.
 DTEND:20270102T143000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270102T123000Z
 LOCATION:American Express Stadium\, Falmer\, East Sussex
 SEQUENCE:0
@@ -292,12 +192,32 @@ DESCRIPTION:Man Utd vs Newcastle - Premier League.\n\nAll dates subject to
  ww.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets 
  and hospitality info.
 DTEND:20270107T220000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270107T200000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
 SUMMARY:Man Utd vs Newcastle - Premier League
 UID:5s75i58b6bfzf36hqmgdoxi50
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+CLASS:PUBLIC
+DESCRIPTION:Chelsea vs Man Utd - FA Cup.\n\nAll dates subject to change. F
+ or fixture info visit https://www.manutd.com/en/matches/mens-team/fixture
+ s. For match coverage\, highlights and reaction go to https://www.manutd.
+ com/en/mutv\, and visit https://tickets.manutd.com for tickets and hospit
+ ality info.
+DTEND:20270110T183000Z
+DTSTAMP:20261228T104855Z
+DTSTART:20270110T163000Z
+LOCATION:Stamford Bridge\, London
+SEQUENCE:0
+SUMMARY:Chelsea vs Man Utd - FA Cup
+UID:tvw43uhx0mpsqzbn1gihha1g
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
@@ -312,7 +232,7 @@ DESCRIPTION:Villa vs Man Utd - Premier League.\n\nAll dates subject to cha
  anutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and 
  hospitality info.
 DTEND:20270116T193000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270116T173000Z
 LOCATION:Villa Park\, Birmingham
 SEQUENCE:0
@@ -332,7 +252,7 @@ DESCRIPTION:Man Utd vs FC Bayern - UEFA Champions League.\n\nAll dates sub
  tps://www.manutd.com/en/mutv\, and visit https://tickets.manutd.com for t
  ickets and hospitality info.
 DTEND:20270120T220000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270120T200000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -352,7 +272,7 @@ DESCRIPTION:Man Utd vs Liverpool - Premier League.\n\nAll dates subject to
  ww.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets 
  and hospitality info.
 DTEND:20270124T183000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270124T163000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -372,7 +292,7 @@ DESCRIPTION:Villarreal vs Man Utd - UEFA Champions League.\n\nAll dates su
  ttps://www.manutd.com/en/mutv\, and visit https://tickets.manutd.com for 
  tickets and hospitality info.
 DTEND:20270127T220000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270127T200000Z
 LOCATION:Estadio de la Cerámica\, Villarreal
 SEQUENCE:0
@@ -392,7 +312,7 @@ DESCRIPTION:Brentford vs Man Utd - Premier League.\n\nAll dates subject to
  ww.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets 
  and hospitality info.
 DTEND:20270201T220000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270201T200000Z
 LOCATION:Gtech Community Stadium\, Brentford\, Middlesex
 SEQUENCE:0
@@ -411,9 +331,9 @@ DESCRIPTION:Man Utd vs Chelsea - Premier League.\n\nAll dates subject to c
  /fixtures. For match coverage\, highlights and reaction go to https://www
  .manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets an
  d hospitality info.
-DTEND:20270206T170000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20270206T150000Z
+DTEND:20270206T193000Z
+DTSTAMP:20261228T104855Z
+DTSTART:20270206T173000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
 SUMMARY:Man Utd vs Chelsea - Premier League
@@ -431,9 +351,9 @@ DESCRIPTION:Man Utd vs Brighton - Premier League.\n\nAll dates subject to
  m/fixtures. For match coverage\, highlights and reaction go to https://ww
  w.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets a
  nd hospitality info.
-DTEND:20270210T220000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20270210T200000Z
+DTEND:20270209T221500Z
+DTSTAMP:20261228T104855Z
+DTSTART:20270209T201500Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
 SUMMARY:Man Utd vs Brighton - Premier League
@@ -451,9 +371,9 @@ DESCRIPTION:Forest vs Man Utd - Premier League.\n\nAll dates subject to ch
  fixtures. For match coverage\, highlights and reaction go to https://www.
  manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and
   hospitality info.
-DTEND:20270220T170000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20270220T150000Z
+DTEND:20270221T183000Z
+DTSTAMP:20261228T104855Z
+DTSTART:20270221T163000Z
 LOCATION:The City Ground\, Nottingham\, Nottinghamshire
 SEQUENCE:0
 SUMMARY:Forest vs Man Utd - Premier League
@@ -471,9 +391,9 @@ DESCRIPTION:Man Utd vs Arsenal - Premier League.\n\nAll dates subject to c
  /fixtures. For match coverage\, highlights and reaction go to https://www
  .manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets an
  d hospitality info.
-DTEND:20270227T170000Z
-DTSTAMP:20261128T111918Z
-DTSTART:20270227T150000Z
+DTEND:20270228T183000Z
+DTSTAMP:20261228T104855Z
+DTSTART:20270228T163000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
 SUMMARY:Man Utd vs Arsenal - Premier League
@@ -492,7 +412,7 @@ DESCRIPTION:Sunderland vs Man Utd - Premier League.\n\nAll dates subject t
  www.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets
   and hospitality info.
 DTEND:20270303T220000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270303T200000Z
 LOCATION:Stadium of Light\, Sunderland
 SEQUENCE:0
@@ -512,7 +432,7 @@ DESCRIPTION:Man Utd vs Everton - Premier League.\n\nAll dates subject to c
  .manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets an
  d hospitality info.
 DTEND:20270313T170000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270313T150000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -532,7 +452,7 @@ DESCRIPTION:Man City vs Man Utd - Premier League.\n\nAll dates subject to
  w.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets a
  nd hospitality info.
 DTEND:20270320T170000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270320T150000Z
 LOCATION:Etihad Stadium\, Manchester
 SEQUENCE:0
@@ -552,7 +472,7 @@ DESCRIPTION:Man Utd vs Hull - Premier League.\n\nAll dates subject to chan
  nutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and h
  ospitality info.
 DTEND:20270410T160000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270410T140000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -572,7 +492,7 @@ DESCRIPTION:Ipswich vs Man Utd - Premier League.\n\nAll dates subject to c
  .manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets an
  d hospitality info.
 DTEND:20270417T160000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270417T140000Z
 LOCATION:Portman Road\, Ipswich\, Suffolk
 SEQUENCE:0
@@ -592,7 +512,7 @@ DESCRIPTION:Man Utd vs Palace - Premier League.\n\nAll dates subject to ch
  manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and
   hospitality info.
 DTEND:20270424T160000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270424T140000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -612,7 +532,7 @@ DESCRIPTION:Coventry vs Man Utd - Premier League.\n\nAll dates subject to
  w.manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets a
  nd hospitality info.
 DTEND:20270501T160000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270501T140000Z
 LOCATION:Coventry Building Society Arena\, Coventry\, West Midlands
 SEQUENCE:0
@@ -632,7 +552,7 @@ DESCRIPTION:Bournemouth vs Man Utd - Premier League.\n\nAll dates subject
  /www.manutd.com/en/mutv\, and visit https://tickets.manutd.com for ticket
  s and hospitality info.
 DTEND:20270508T160000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270508T140000Z
 LOCATION:Vitality Stadium\, Bournemouth\, Dorset
 SEQUENCE:0
@@ -652,7 +572,7 @@ DESCRIPTION:Man Utd vs Leeds - Premier League.\n\nAll dates subject to cha
  anutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and 
  hospitality info.
 DTEND:20270515T160000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270515T140000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0
@@ -672,7 +592,7 @@ DESCRIPTION:Spurs vs Man Utd - Premier League.\n\nAll dates subject to cha
  anutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and 
  hospitality info.
 DTEND:20270523T160000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270523T140000Z
 LOCATION:Tottenham Hotspur Stadium\, London
 SEQUENCE:0
@@ -692,7 +612,7 @@ DESCRIPTION:Man Utd vs Fulham - Premier League.\n\nAll dates subject to ch
  manutd.com/en/mutv\, and visit https://tickets.manutd.com for tickets and
   hospitality info.
 DTEND:20270530T170000Z
-DTSTAMP:20261128T111918Z
+DTSTAMP:20261228T104855Z
 DTSTART:20270530T150000Z
 LOCATION:Old Trafford\, Manchester
 SEQUENCE:0

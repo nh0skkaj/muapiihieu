@@ -1,63 +1,7 @@
 {
-  "updatedAt": "2026-11-28T11:23:42Z",
+  "updatedAt": "2026-12-28T10:53:10Z",
   "source": "manutd.com",
   "matches": [
-    {
-      "id": "ics-20261128T150000Z",
-      "home": "Manchester United",
-      "away": "Brentford",
-      "name": "Manchester United vs Brentford",
-      "league": "Premier League",
-      "utc": "2026-11-28T15:00:00Z"
-    },
-    {
-      "id": "ics-20261202T201500Z",
-      "home": "Newcastle",
-      "away": "Manchester United",
-      "name": "Newcastle vs Manchester United",
-      "league": "Premier League",
-      "utc": "2026-12-02T20:15:00Z"
-    },
-    {
-      "id": "ics-20261205T150000Z",
-      "home": "Manchester United",
-      "away": "Coventry",
-      "name": "Manchester United vs Coventry",
-      "league": "Premier League",
-      "utc": "2026-12-05T15:00:00Z"
-    },
-    {
-      "id": "ics-20261208T200000Z",
-      "home": "Manchester United",
-      "away": "Leipzig",
-      "name": "Manchester United vs Leipzig",
-      "league": "UEFA Champions League",
-      "utc": "2026-12-08T20:00:00Z"
-    },
-    {
-      "id": "ics-20261213T190000Z",
-      "home": "Palace",
-      "away": "Manchester United",
-      "name": "Palace vs Manchester United",
-      "league": "Premier League",
-      "utc": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "ics-20261220T163000Z",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "name": "Arsenal vs Manchester United",
-      "league": "Premier League",
-      "utc": "2026-12-20T16:30:00Z"
-    },
-    {
-      "id": "ics-20261227T163000Z",
-      "home": "Manchester United",
-      "away": "Forest",
-      "name": "Manchester United vs Forest",
-      "league": "Premier League",
-      "utc": "2026-12-27T16:30:00Z"
-    },
     {
       "id": "ics-20261230T193000Z",
       "home": "Manchester United",
@@ -81,6 +25,14 @@
       "name": "Manchester United vs Newcastle",
       "league": "Premier League",
       "utc": "2027-01-07T20:00:00Z"
+    },
+    {
+      "id": "ics-20270110T163000Z",
+      "home": "Chelsea",
+      "away": "Manchester United",
+      "name": "Chelsea vs Manchester United",
+      "league": "FA Cup",
+      "utc": "2027-01-10T16:30:00Z"
     },
     {
       "id": "ics-20270116T173000Z",
@@ -123,36 +75,36 @@
       "utc": "2027-02-01T20:00:00Z"
     },
     {
-      "id": "ics-20270206T150000Z",
+      "id": "ics-20270206T173000Z",
       "home": "Manchester United",
       "away": "Chelsea",
       "name": "Manchester United vs Chelsea",
       "league": "Premier League",
-      "utc": "2027-02-06T15:00:00Z"
+      "utc": "2027-02-06T17:30:00Z"
     },
     {
-      "id": "ics-20270210T200000Z",
+      "id": "ics-20270209T201500Z",
       "home": "Manchester United",
       "away": "Brighton",
       "name": "Manchester United vs Brighton",
       "league": "Premier League",
-      "utc": "2027-02-10T20:00:00Z"
+      "utc": "2027-02-09T20:15:00Z"
     },
     {
-      "id": "ics-20270220T150000Z",
+      "id": "ics-20270221T163000Z",
       "home": "Forest",
       "away": "Manchester United",
       "name": "Forest vs Manchester United",
       "league": "Premier League",
-      "utc": "2027-02-20T15:00:00Z"
+      "utc": "2027-02-21T16:30:00Z"
     },
     {
-      "id": "ics-20270227T150000Z",
+      "id": "ics-20270228T163000Z",
       "home": "Manchester United",
       "away": "Arsenal",
       "name": "Manchester United vs Arsenal",
       "league": "Premier League",
-      "utc": "2027-02-27T15:00:00Z"
+      "utc": "2027-02-28T16:30:00Z"
     },
     {
       "id": "ics-20270303T200000Z",
